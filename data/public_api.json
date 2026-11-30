@@ -1,7 +1,7 @@
 {
   "api": "RegIntel Public API",
   "version": "v1",
-  "generatedAt": "2026-11-30T03:43:27.054Z",
+  "generatedAt": "2026-11-30T14:32:43.064Z",
   "refreshCadence": "Every 5 minutes",
   "coverage": [
     "SEBI",
@@ -10,8 +10,100 @@
     "CBDT",
     "CBIC"
   ],
-  "notificationCount": 127,
+  "notificationCount": 131,
   "notifications": [
+    {
+      "id": "rbi-1796049160863-mah8",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+      "refNumber": "RBI/FMRD/2026-27/480",
+      "publishDate": "2026-11-30",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+      "rawText": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 — <table width=\"100%\" border=\"0\" align=\"center\" class=\"td\"><tr><td><p>RBI/FMRD/2026-27/480<br> FMRD.DIRD.No.05/14.01.001/2026-27</p> <p align=\"right\">November 30, 2026</p> <p>To</p> <p>All Eligible Market Participants</p> <p>Madam / Sir,</p> <p align=\"center\" class=\"head\">Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026</p> <p>Please refer to Paragraph 6 the <a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62516\" target=\"_blank\" class=\"links\">Statement on Developmental and Regulatory Policies</a> announced as a part of the <a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62514\" target=\"_blank\" class=\"links\">Bi-monthly Monetary Policy Statement for 2026-27 dated April 08, 2026</a>, regarding the development of term money market. Accordingly, <a href=\"https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63023\" target=\"_blank\" class=\"links\">draft directions</a> were released for public comments on June 25, 2026.</p> <p>2. Based on the feedback received, the <a href=\"#MD\" class=\"links\">Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026</a>, have since been finalised and are enclosed herewith.</p> <p>3. These Directions have been issued by the Reserve Bank in exercise of the powers conferred under section 45W of the Reserve Bank of India Act, 1934, and of all the powers enabling it in this behalf.</p> <p>4. These Directions shall come into force with immediate effect.</p> <p align=\"right\">Yours faithfully</p> <p align=\"right\">(Dimple Bhandia)<br> Chief General Manager</p><hr> <p align=\"center\" class=\"head\"><a id=\"MD\"></a>RESERVE BANK OF INDIA<br> FINANCIAL MARKETS REGULATION DEPARTMENT<br> 9th FLOOR, CENTRAL OFFICE BUILDING, FORT<br> MUMBAI 400 001</p> <p class=\"head\" align=\"center\">Notification No. FMRD.DIRD.06/14.01.001/2026-27 dated November 30, 2026</p> <p class=\"head\" align=\"center\">Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026</p> <p>In exercise of the powers conferred under section 45W of the Reserve Bank of India Act, 1934 (hereinafter called the Act) read with section 45U of the Act and of all the powers enabling it in this behalf, the Reserve Bank of India (hereinafter called the Reserve Bank), hereby issues the following Directions to all persons and agencies eligible to deal in Call, Notice and Term Money Markets.</p> <p class=\"head\">1. Short title and commencement </p> <p>(a) These Directions shall be called the Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026.</p> <p>(b) These Directions shall be applicable with immediate effect.</p> <p class=\"head\">2. Applicability</p> <p>These Directions shall be applicable to all transactions undertaken by eligible participants in the call, notice and term money markets.</p> <p class=\"head\">3. Definitions</p> <p>(a) For the purpose of these Directions, unless the context otherwise requires:</p> <p>(i) <span class=\"head\">&ldquo;All India Financial Institution (AIFI)&rdquo;</span> shall include: (a) Export Import Bank of India, (b) National Bank for Agriculture and Rural Development, (c) National Housing Bank, (d) Small Industries Development Bank of India and (e) National Bank for Financing Infrastructure and Development;</p> <p>(ii) <span class=\"head\">&ldquo;Bank&rdquo;</span> means a banking company (including a Payments Bank and a Small Finance Bank) as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 or a &ldquo;regional rural bank&rdquo;, a &ldquo;corresponding new bank&rdquo; or &ldquo;State Bank of India&rdquo; as defined in clauses (ja), (da) and (nc), of section 5 respectively thereof, or a &ldquo;cooperative bank&rdquo; as defined in clause (cci) of section 5 read with section 56 of the said Act;</p> <p>(iii) <span class=\"head\">&ldquo;Call Money&rdquo;</span> means borrowing or lending in unsecured funds on overnight basis;</p> <p>(iv) <span class=\"head\">&ldquo;Capital Funds&rdquo;</span> shall have the meaning assigned in the applicable capital regulations issued by the Department of Regulation of the Reserve Bank as amended from time to time and shall be calculated as per the latest audited balance sheet;</p> <p>(v) <span class=\"head\">&ldquo;Company&rdquo;</span> means a company as defined in Section 2 (20) of the Companies Act, 2013 (18 of 2013);</p> <p>(vi) <span class=\"head\">&ldquo;Electronic Trading Platform&rdquo; or &ldquo;ETP&rdquo;</span> shall have the meaning assigned in paragraph 2(a)(ii) of the <a href=\"https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12870\" target=\"_blank\" class=\"links\">Master Direction &ndash; Reserve Bank of India (Electronic Trading Platforms) Directions, 2025</a>, as modified from time to time;</p> <p>(vii) <span class=\"head\">&ldquo;Exchange&rdquo;</span> shall mean &lsquo;recognised stock exchange&rsquo; and shall have the same meaning as assigned to in Section 2(f) of the Securities Contract Regulation Act, 1956;</p> <p>(viii) <span class=\"head\">&ldquo;Fortnight&rdquo;</span> shall have the meaning assigned to it under section 42 of the Reserve Bank of India Act, 1934;</p> <p>(ix) <span class=\"head\">&ldquo;Negotiated Dealing System-CALL&rdquo; or &ldquo;NDS-CALL&rdquo;</span> is the electronic trading platform for execution and reporting of transactions in Call, Notice and Term Money Markets;</p> <p>(x) <span class=\"head\">&ldquo;Net Owned Fund&rdquo;</span> shall have the meaning assigned to it under the Explanation to section 45-IA of the Reserve Bank of India Act, 1934;</p> <p>(xi) <span class=\"head\">Non-Banking Financial Company (NBFC)</span> means a company as defined in Section 45I(f) of the Reserve Bank of India Act, 1934;</p> <p>(xii) <span class=\"head\">&ldquo;Notice Money&rdquo;</span> means borrowing or lending in unsecured funds for tenors up to and inclusive of 14 days excluding overnight borrowing or lending;</p> <p>(xiii) <span class=\"head\">&ldquo;Over-the-Counter markets&rdquo; or &ldquo;OTC markets&rdquo;</span> refers to markets where transactions are undertaken in any manner other than on exchanges and shall include those executed on electronic trading platforms;</p> <p>(xiv) <span class=\"head\">&ldquo;Payments Bank&rdquo;</span> means a bank licensed under section 22 of the Banking Regulation Act, 1949 and governed by the terms of the <a href=\"https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=32615\" target=\"_blank\" class=\"links\">&ldquo;Reserve Bank Guidelines for Licensing of Payments Banks&rdquo; dated November 27, 2014</a>, as amended from time to time;</p> <p>(xv) <span class=\"head\">&ldquo;Standalone Primary Dealer&rdquo;</span> shall have the meaning assigned to it in paragraph 6(21) of the <a href=\"https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12965\" target=\"_blank\" class=\"links\">Reserve Bank of India (Non-Banking Financial Companies &ndash; Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025 dated November 28, 2025</a>, as amended from time to time;</p> <p>(xvi) <span class=\"head\">&ldquo;Small Finance Bank&rdquo;</span> means a bank licensed under section 22 of the Banking Regulation Act, 1949 and governed by the terms of the <a href=\"https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=32614\" target=\"_blank\" class=\"links\">&ldquo;Reserve Bank Guidelines for Licensing of Small Finance Banks&rdquo; dated November 27, 2014</a>, as amended from time to time;</p> <p>(xvii) <span class=\"head\">&ldquo;Term Money&rdquo;</span> means borrowing or lending in unsecured funds for periods exceeding 14 days and up to one year.</p> <p>(b) Words and expressions used but not defined in these Directions shall have the meaning assigned to them in the Reserve Bank of India Act, 1934.</p> <p class=\"head\">4. Participants</p> <p>(a) The following entities shall be eligible to participate in the Call, Notice and Term Money Markets, both as borrowers and lenders:</p> <ol type=\"i\"> <li> <p>Scheduled Commercial Banks (excluding Local Area Banks);</p> </li> <li> <p>Small Finance Banks;</p> </li> <li> <p>Regional Rural Banks;</p> </li> <li> <p>State Co-operative Banks, District Central Co-operative Banks and Urban Co-operative Banks (hereinafter Co-operative Banks); and</p> </li> <li> <p>Standalone Primary Dealers.</p> </li> </ol> <p>(b) Payments Banks shall be eligible to participate in the call and notice money markets, both as borrowers and lenders, and in the term money market only as borrowers.</p> <p>(c) AIFIs and NBFCs, including Housing Finance Companies (HFCs), but excluding NBFCs - Base layer (NBFCs-BL), shall be eligible to participate in the term money market both as borrowers and lenders. </p> <p>(d) Companies shall be eligible to participate in the term money market as lenders.</p> <p class=\"head\">5. Prudential limits</p> <p>(a) Prudential limits in respect of outstanding lending transactions in the Call, Notice and Term Money Markets shall be decided by the participants with the approval of their Board / Board Committee, as the case may be. In case of entities regulated by Reserve Bank, the prudential limits shall be within the regulatory framework of the exposure norms prescribed by the Department of Regulation of the Reserve Bank for the entity concerned.</p> <p>(b) Prudential limits for outstanding borrowing transactions in the Call, Notice and Term Money Markets are set out in <a href=\"#T1\" class=\"links\">Table 1</a>.</p> <table width=\"90%\" border=\"0\" align=\"center\" cellpadding=\"0\" cellspacing=\"1\" class=\"tablebg\"> <tr> <td colspan=\"3\" align=\"center\"><span class=\"head\"><a id=\"T1\"></a>Table 1: Prudential limits for outstanding borrowing transactions in Call, Notice and Term Money Markets</span></td> </tr> <tr> <td width=\"6%\" align=\"center\"><span class=\"head\">Sr. No.</span></td> <td width=\"40%\" align=\"center\"><span class=\"head\">Participant Category</span></td> <td width=\"54%\" align=\"center\"><span class=\"head\">Prudential Limit</span></td> </tr> <tr> <td align=\"center\" valign=\"top\">1 </td> <td valign=\"top\">Scheduled Commercial Banks </td> <td valign=\"top\"><span class=\"head\">Call and Notice and Term Money</span><br> <br> Internal board approved limits within the prudential limits for inter-bank liabilities prescribed by Department of Regulation, Reserve Bank of India.</td> </tr> <tr> <td align=\"center\" valign=\"top\">2 </td> <td valign=\"top\">Small Finance Banks</td> <td valign=\"top\"><span class=\"head\">Call and Notice and Term Money</span><br> <br> Internal board approved limits within the prudential limits for inter-bank liabilities prescribed by Department of Regulation, Reserve Bank of India.</td> </tr> <tr> <td align=\"center\" valign=\"top\">3 </td> <td valign=\"top\">Payments Banks, and Regional Rural Banks</td> <td valign=\"top\"><span class=\"head\">Call and Notice and Term Money</span><br> <br> (i) 100 per cent of capital funds, on a daily average basis in a reporting fortnight, and<br> <br> (ii) 125 per cent of capital funds on any given day.</td> </tr> <tr> <td align=\"center\" valign=\"top\">4 </td> <td valign=\"top\">Co-operative Banks</td> <td valign=\"top\"><span class=\"head\">Call and Notice and Term Money</span><br> <br> 2.0 per cent of aggregate deposits as at the end of the previous financial year.</td> </tr> <tr> <td align=\"center\" valign=\"top\">5 </td> <td valign=\"top\">Standalone Primary Dealers</td> <td valign=\"top\"><span class=\"head\">Call and Notice Money</span><br> <br> 225 per cent of Net Owned Fund (NOF) as at the end of the previous financial year on a daily average basis in a reporting fortnight.<br> <br> <span class=\"head\">Term Money</span><br> <br> Aggregate outstanding borrowings through term money and inter-corporate deposits (ICDs) together shall not exceed 400 per cent of Net Owned Fund (NOF) as at the end of previous financial year.<br> <br> Provided that the total outstanding borrowings through ICDs shall not exceed the limit prescribed in the <a href=\"https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12938\" target=\"_blank\" class=\"links\">Reserve Bank of India (Standalone Primary Dealers) Directions, 2025 dated November 28, 2025</a>, as amended from time to time.</td> </tr> <tr> <td align=\"center\" valign=\"top\">6</td> <td valign=\"top\">AIFIs</td> <td valign=\"top\"><span class=\"head\">Term Money</span><br> <br> Internal board approved limits within the prudential limits prescribed by Department of Regulation, Reserve Bank of India.</td> </tr> <tr> <td align=\"center\" valign=\"top\">7</td> <td valign=\"top\">NBFCs (including HFCs) excluding NBFCs- BL</td> <td valign=\"top\"><span class=\"head\">Term Money</span><br> <br> 200 per cent of NOF as at the end of previous financial year.</td> </tr> </table><p>(c) Eligible participants may, with the approval of their respective Board of Directors (or equivalent bodies), fix separate internal limits for borrowing and lending transactions within the applicable prudential limits prescribed under paragraphs (a) and (b) above. The internal limits so arrived at by the eligible participants shall be conveyed to the Clearcorp Dealing System Ltd., the NDS-CALL system operator authorised by the Reserve Bank for setting of limits in the NDS-CALL platform immediately after approval.</p><p>(d) Any lending in the term money market by participants specified at paragraphs 4(a) (i) to (iv) and 4(c) ibid to AIFIs and eligible NBFCs (including HFCs) as at paragraph 4(c) ibid shall be subject to the regulatory guidelines applicable to loans and advances issued by the Department of Regulation, Reserve Bank of India, except the guidelines on interest rates on advances and monitoring of the end-use of the funds. </p><p class=\"head\">6. General guidelines</p><p>(a) <span class=\"head\">Trading venues:</span> Call, Notice and Term Money transactions shall be executed in Over-the-Counter markets, including on the NDS-CALL platform or any other Electronic Trading Platform authorised for the purpose by the Reserve Bank.</p><p>(b) <span class=\"head\">Market timings:</span> The market timings for Call, Notice and Term Money transactions shall be from 9:00 AM to 7:00 PM on each business day or as specified by the Reserve Bank from time to time.</p><p>(c) <span class=\"head\">Market practices and documentation:</span> Eligible participants shall follow the standard market practices, methodologies and documentation prescribed by FIMMDA, in consultation with the Reserve Bank, from time to time.</p><p class=\"head\">7. Cancellation and termination</p><p>(a) A Call, Notice or Term Money transaction shall, normally, not be cancelled.</p><p>(b) A Notice or Term Money transaction can be terminated before maturity at a mutually agreed price. A term money transaction can be terminated only after 14 days from the date of the transaction.</p><p class=\"head\">8. Reporting requirements</p><p>(a) All Call, Notice or Term Money transactions, other than those executed on NDS-CALL platform, shall be reported to the NDS-CALL platform within 15 minutes of execution (the time when interest rate is agreed), by both counterparties to the transaction or by the Electronic Trading Platform concerned, as the case may be. For this purpose, all eligible participants in the Call, Notice and Term Money Markets shall obtain membership of NDS-CALL platform. </p><p>(b) A Call, Notice or Term Money transaction executed on the NDS-CALL platform need not be reported separately.</p><p>(c) Any cancellation or termination of a Call, Notice and Term Money transaction shall be reported on the NDS-CALL platform within 15 minutes of cancellation or termination by each counterparty to the transaction or by the Electronic Trading Platform concerned, as the case may be.</p><p>(d) Any misreporting or multiple reporting of the same OTC markets deal by a counterparty shall be immediately brought to the notice of the operator of NDS-CALL system and also to the Financial Markets Regulation Department, Reserve Bank of India, Central Office, Fort, Mumbai, through email.</p><p><span class=\"head\">9. Obligation to provide information sought by the Reserve Bank:</span> The Reserve Bank may call for any information or statement or seek any clarification, which in the opinion of the Reserve Bank is relevant, from persons or agencies dealing in the Call, Notice and Term Money Markets, including eligible participants, and such persons, agencies and participants shall furnish such information, statement or clarification, within the specified time period.</p><p><span class=\"head\">10. Dissemination of data:</span> The Reserve Bank or any other person authorised by the Reserve Bank, may publish any anonymised data related to transactions in Call, Notice and Term Money Markets.</p><p><span class=\"head\">11. Violation of Directions:</span> In the event of any person or agency violating any provision of these Directions or the provisions of any other applicable law, the Reserve Bank may, in addition to taking any penal or regulatory action in accordance with law, disallow that person or agency from dealing in the Call, Notice and Term Money Markets for a period not exceeding one month at a time, after providing reasonable opportunity to the person or agency to defend its actions, and such action may be made public by the Reserve Bank.</p><p class=\"head\">12. Repeal and saving</p><p>(a) With the issue of these Directions, the existing Directions, instructions, and guidelines relating to transactions in the call, notice and term money markets, as indicated in <a href=\"#AN1\" class=\"links\">Annex I</a> to these Directions, stand repealed. The directions, instructions, and guidelines repealed prior to the issuance of these Directions shall continue to remain repealed.</p><p>(b) Notwithstanding such repeal, any action taken or purported to have been taken, or initiated under the repealed Directions, instructions, or guidelines shall continue to be governed by the provisions thereof. All approvals or acknowledgments granted under these repealed lists shall be deemed as governed by these Directions. Further, the repeal of these directions, instructions, or guidelines shall not in any way prejudicially affect:</p><ol type=\"i\"> <li> <p>any right, obligation or liability acquired, accrued, or incurred thereunder;</p> </li> <li> <p>any, penalty, forfeiture, or punishment incurred in respect of any contravention committed thereunder;</p> </li> <li> <p>any investigation, legal proceeding, or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture, or punishment as aforesaid; and any such investigation, legal proceedings or remedy may be instituted, continued, or enforced and any such penalty, forfeiture or punishment may be imposed as if those directions, instructions, or guidelines had not been repealed.</p> </li> </ol><p>(Dimple Bhandia)<br> Chief General Manager </p><hr> <p align=\"right\" class=\"head\"><a id=\"AN1\"></a>Annex I</p> <p align=\"center\" class=\"head\">List of circulars superseded</p> <p class=\"head\">1. List of directions / circulars superseded vide Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026</p> <ol type=\"a\"> <li> <p><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12511&Mode=0\" target=\"_blank\" class=\"links\">FMRD.DIRD.02/14.01.001/2023-24 dated June 08, 2023</a></p> </li> <li> <p><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12120&Mode=0\" target=\"_blank\" class=\"links\">FMRD.DIRD.06/14.01.001/2021-22 dated June 25, 2021</a></p> </li> <li> <p><a href=\"https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12061\" target=\"_blank\" class=\"links\">FMRD.DIRD.01/14.01.001/2021-22 dated April 01, 2021</a></p> </li> </ol> <p class=\"head\">2. List of directions / circulars superseded vide Master Direction- Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021</p> <ol type=\"a\"> <li> <p><a href=\"https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12006&Mode=0\" target=\"_blank\" class=\"links\">FMRD.DIRD.01/14.01.001/2020-21 dated December 04, 2020</a></p> </li> <li> <p><a href=\"https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11405&Mode=0\" target=\"_blank\" class=\"links\">FMRD.DIRD.09/14.01.001/2018-19 dated October 29, 2018</a></p> </li> <li> <p><a href=\"https://rbi.org.in/scripts/NotificationUser.aspx?Id=10495&fn=6&Mode=0\" target=\"_blank\" class=\"links\">FMRD.Master Direction No.2/2016-17 dated July 07, 2016</a></p> </li> </ol></td></tr></table> — Mon, 30 Nov 2026 17:05:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "audit requirements",
+        "disclosure norms",
+        "corporate governance",
+        "fintech & payments",
+        "investment products"
+      ],
+      "applicableEntities": [],
+      "urgency": "HIGH",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-11-30T14:32:40.863Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1796049160860-tgm1",
+      "regulator": "RBI",
+      "title": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
+      "refNumber": "RBI/2026-27/317",
+      "publishDate": "2026-11-30",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0",
+      "rawText": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) — <table width=\"100%\" border=\"0\" align=\"center\" class=\"td\"> <tr> <td><p>RBI/2026-27/317<br> A.P. (DIR Series) Circular No. 29</p> <p align=\"right\">November 30, 2026</p> <p>To<br> All Authorised Persons</p> <p>Madam / Sir,</p> <p class=\"head\">Compliance with Hon&rsquo;ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)</p> <p>Attention of Authorised Persons is drawn to the <a href=\"https://api.sci.gov.in/supremecourt/2024/17879/17879_2024_13_1501_61229_Judgement_30-Apr-2025.pdf\" target=\"_blank\" class=\"links\">Order of the Hon&rsquo;ble Supreme Court dated April 30, 2025</a> in the matter of Pragya Prasun and Ors. vs. Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs. Union of India and Ors. (W.P.(C) 49 of 2025). </p> <p>2. In light of the above, Authorised Persons are hereby directed to undertake appropriate measures to ensure strict compliance with the above Supreme Court Order.</p> <p>3. The directions contained in this circular have been issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999 (42 of 1999) and are without prejudice to permissions / approvals, if any, required under any other law.</p> <p>4. The instructions contained in &lsquo;<a href=\"https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=11518\" target=\"_blank\" class=\"links\">Master Direction &ndash; Money Changing Activities</a>&rsquo; are being modified accordingly.</p> <p align=\"right\">Yours faithfully,</p> <p align=\"right\">(N Senthil Kumar)<br> Chief General Manager</p></td> </tr></table> — Mon, 30 Nov 2026 17:20:00",
+      "aiSummary": "Official RBI release: Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025). See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "foreign exchange"
+      ],
+      "applicableEntities": [],
+      "urgency": "MEDIUM",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-11-30T14:32:40.860Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1796049160858-0lr5",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+      "refNumber": "",
+      "publishDate": "2026-11-30",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
+      "rawText": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 — Mon, 30 Nov 2026 17:55:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-11-30T14:32:40.858Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1796049160855-939y",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+      "refNumber": "",
+      "publishDate": "2026-11-30",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+      "rawText": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 — Mon, 30 Nov 2026 17:55:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-11-30T14:32:40.855Z",
+      "isNew": true
+    },
     {
       "id": "sebi-1795910418065-92ig",
       "regulator": "SEBI",
@@ -2996,7 +3088,7 @@
       "name": "SEBI Legal Circulars & Guidelines",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&smid=0&ssid=7",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-11-30T03:43:22.125Z",
+      "lastScrapeTime": "2026-11-30T14:32:39.884Z",
       "lastScrapeStatus": "success",
       "lastScrapeMessage": "Extracted 25 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 25
@@ -3007,9 +3099,9 @@
       "name": "RBI Notifications & Master Directions",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-11-30T03:43:23.062Z",
+      "lastScrapeTime": "2026-11-30T14:32:40.866Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 10 items; 4 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
     },
     {
@@ -3018,7 +3110,7 @@
       "name": "Ministry of Corporate Affairs Notifications & Circulars",
       "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-11-30T03:43:23.389Z",
+      "lastScrapeTime": "2026-11-30T14:32:40.960Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: MCA returned HTTP 403",
       "totalItemsScraped": 0
@@ -3029,7 +3121,7 @@
       "name": "CBDT / Income Tax Circulars & Orders",
       "url": "https://www.incometaxindia.gov.in/circular-rss-feed/-/asset_publisher/bxhj/rss",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-11-30T03:43:23.977Z",
+      "lastScrapeTime": "2026-11-30T14:32:41.627Z",
       "lastScrapeStatus": "success",
       "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
@@ -3040,7 +3132,7 @@
       "name": "CBIC / GST & Customs Notifications",
       "url": "https://taxinformation.cbic.gov.in/",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-11-30T03:43:26.899Z",
+      "lastScrapeTime": "2026-11-30T14:32:42.919Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: fetch failed",
       "totalItemsScraped": 0
