@@ -1,7 +1,7 @@
 {
   "api": "RegIntel Public API",
   "version": "v1",
-  "generatedAt": "2026-12-02T18:31:40.385Z",
+  "generatedAt": "2026-12-03T19:55:01.469Z",
   "refreshCadence": "Every 5 minutes",
   "coverage": [
     "SEBI",
@@ -10,8 +10,126 @@
     "CBDT",
     "CBIC"
   ],
-  "notificationCount": 132,
+  "notificationCount": 137,
   "notifications": [
+    {
+      "id": "rbi-1796327697114-6tdn",
+      "regulator": "RBI",
+      "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+      "refNumber": "RBI/2026-27/320",
+      "publishDate": "2026-12-03",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+      "rawText": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment — <table width=\"100%\" border=\"0\" align=\"center\" class=\"td\"> <tr> <td><p>RBI/2026-27/320<br> A.P. (DIR Series) Circular No. 30</p> <p align=\"right\">December 03, 2026</p> <p>To,</p> <p>All Authorised Dealers</p> <p>Madam / Sir,</p> <p class=\"head\">Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) &ndash; Amendment</p> <p>Attention of Authorised Dealers is invited to the <a href=\"https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10485\" target=\"_blank\" class=\"links\">Master Direction - Risk Management and Inter-Bank Dealings dated July 05, 2016</a>, as amended from time to time, and the <a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13738&Mode=0\" target=\"_blank\" class=\"links\">A.P. (DIR Series) Circular No. 26 dated October 10, 2026</a>.</p> <p>2. The Reserve Bank is in receipt of feedback from Authorised Dealers about the operational difficulties being posed by the applicability of FERR based on a transaction threshold of USD 2 million. Authorised Dealers have, in particular, highlighted implementation challenges in monitoring compliance with the threshold where users deal with multiple Authorised Dealers.</p> <p>3. On a review of the feedback and in partial modification of the instructions issued <em>vide</em> <a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13738&Mode=0\" target=\"_blank\" class=\"links\">A.P.(DIR Series) Circular No. 26 dated October 10, 2026</a>, it has been decided that an Authorised Dealer shall not be required to maintain FERR for foreign exchange derivative contracts involving INR, undertaken by the Authorised Dealer with a Micro or a Small Enterprise, as defined in the Micro, Small and Medium Enterprises Development (MSED) Act, 2006<sup data-toggle=\"tooltip\" title=\"Currently defined in terms of Gazette Notification S.O. 1364 (E) dated March 21, 2025.\"><a href=\"#F1\" class=\"links\">1</a></sup>. For all other users, an Authorised Dealer shall maintain FERR against all foreign exchange derivative contracts involving INR, undertaken with the users to hedge current account transactions where the user is purchasing foreign currency against INR, irrespective of the notional amount of the contract.</p> <p>4. The above provisions shall apply to contracts undertaken after the date of this Circular. FERR in respect of contracts undertaken on or before the date of this Circular shall continue to be maintained in terms of <a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13738&Mode=0\" target=\"_blank\" class=\"links\">A.P. (DIR Series) Circular No. 26 dated October 10, 2026</a>, as applicable. Any rollover of such contracts after the date of this Circular shall be treated as a fresh contract for the purposes of this Circular.</p> <p>5. These Directions are issued in exercise of the powers conferred by Sections 10(4) and 11(1) of the FEMA, 1999, and Section 45W of the Reserve Bank of India Act, 1934, and are without prejudice to permissions / approvals, if any, required under any other law.</p> <p>6. The <a href=\"https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10485\" target=\"_blank\" class=\"links\">Master Direction - Risk Management and Inter-Bank Dealings dated July 05, 2016</a>, has been updated accordingly. Certain other instructions issued <em>vide</em> circulars set out in <a href=\"#AN1\" class=\"links\">Annex-1</a> to this Circular have also been updated in the Master Direction <em>ibid</em>. The amendments are set out in <a href=\"#AN2\" class=\"links\">Annex-2</a>.</p> <p align=\"right\">Yours faithfully,</p> <p align=\"right\">(Dimple Bhandia)<br> Chief General Manager</p><hr> <p class=\"head\" align=\"right\"><a id=\"AN1\"></a>Annex-1</p> <p class=\"head\" align=\"center\">List of circulars which have been consolidated</p> <table width=\"80%\" border=\"0\" align=\"center\" cellpadding=\"0\" cellspacing=\"1\" class=\"tablebg\"> <tr class=\"head\"> <td width=\"12%\" align=\"center\">Sr. No.</td> <td width=\"42%\" align=\"center\">Circular No.</td> <td width=\"46%\" align=\"center\">Date</td> </tr> <tr> <td align=\"center\">1</td> <td><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13344&Mode=0\" target=\"_blank\" class=\"links\">A. P. (DIR Series) Circular No. 24</a></td> <td>March 27, 2026</td> </tr> <tr> <td align=\"center\">2</td> <td><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13363&Mode=0\" target=\"_blank\" class=\"links\">A. P. (DIR Series) Circular No. 03</a></td> <td>April 01, 2026</td> </tr> <tr> <td align=\"center\">3</td> <td><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13373&Mode=0\" target=\"_blank\" class=\"links\">A. P. (DIR Series) Circular No. 07</a></td> <td>April 20, 2026</td> </tr> <tr> <td align=\"center\">4</td> <td><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13470&Mode=0\" target=\"_blank\" class=\"links\">A. P. (DIR Series) Circular No. 13</a></td> <td>June 08, 2026</td> </tr> <tr> <td align=\"center\">5</td> <td><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13529&Mode=0\" target=\"_blank\" class=\"links\">A. P. (DIR Series) Circular No. 16</a></td> <td>June 23, 2026</td> </tr> <tr> <td align=\"center\">6</td> <td><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13737&Mode=0\" target=\"_blank\" class=\"links\">A. P. (DIR Series) Circular No. 25</a></td> <td>October 10, 2026</td> </tr> <tr> <td align=\"center\">7</td> <td><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13738&Mode=0\" target=\"_blank\" class=\"links\">A. P. (DIR Series) Circular No. 26</a></td> <td>October 10, 2026</td> </tr> <tr> <td align=\"center\">8</td> <td><a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13739&Mode=0\" target=\"_blank\" class=\"links\">A. P. (DIR Series) Circular No. 27</a></td> <td>October 12, 2026</td> </tr> <tr> <td align=\"center\">9</td> <td>A. P. (DIR Series) Circular No. 30</td> <td>December 03, 2026</td> </tr> </table> <hr> <p class=\"head\" align=\"right\"><a id=\"AN2\"></a>Annex-2</p> <table width=\"95%\" border=\"0\" align=\"center\" cellpadding=\"0\" cellspacing=\"1\" class=\"tablebg\"> <tr align=\"center\" class=\"head\"> <td width=\"8%\">Sr. No.</td> <td width=\"36%\">Existing Directions</td> <td width=\"56%\">Revised/Additional Directions</td> </tr> <tr> <td colspan=\"3\" valign=\"top\">New definition shall be inserted at paragraph 1 (i) of Part A (Section I)</td> </tr> <tr> <td align=\"center\" valign=\"top\">1</td> <td align=\"center\" valign=\"top\">-</td> <td valign=\"top\">(35) &lsquo;Related Party&rsquo; shall have the same meaning as assigned to it under the Indian Accounting Standard (Ind AS) 24 &ndash; Related Party Disclosures or International Accounting Standard (IAS) 24 &ndash; Related Party Disclosures or any other equivalent accounting standards.</td> </tr> <tr> <td colspan=\"2\" valign=\"top\">Paragraph 2.3 (iii) of Part A (Section I) shall be modified</td> <td valign=\"top\">&nbsp;</td> </tr> <tr> <td align=\"center\" valign=\"top\">2</td> <td valign=\"top\">Authorised Dealer Category-I banks with an operating IFSC Banking Unit and Standalone Primary Dealers authorised as Authorised Dealer Category-III may offer NDDCs involving INR to resident users for the purpose of hedging and to non-resident users without any restriction in terms of purpose. </td> <td valign=\"top\">Authorised Dealer Category-I banks with an operating IFSC Banking Unit and Standalone Primary Dealers authorised as Authorised Dealer Category-III may offer NDDCs involving INR to users for the purpose of hedging. </td> </tr> <tr> <td colspan=\"3\" valign=\"top\">Paragraph 2.4 (i) of Part A (Section I) shall be modified </td> </tr> <tr> <td align=\"center\" valign=\"top\">3</td> <td valign=\"top\">While offering a foreign exchange derivative contract involving INR to a user, other than NDDCs involving INR offered to non-resident users, and during the life of such contracts, Authorised Dealers shall ensure that:</td> <td valign=\"top\">While offering a foreign exchange derivative contract involving INR to a user and during the life of such contracts, Authorised Dealers shall ensure that:</td> </tr> <tr> <td colspan=\"3\" valign=\"top\">The provisio at paragraph 2.4 (i) (e) of Part A (Section I) shall be modified</td> </tr> <tr> <td align=\"center\" valign=\"top\">4</td> <td valign=\"top\">Provided that Authorised Dealers shall permit users to take position up to USD 100 million equivalent of notional value (outstanding at any point of time), across all Authorised Dealers, for hedging contracted exposure without the requirement to establish the existence of underlying exposure. Authorised Dealers shall inform users that while they are not required to establish the existence of underlying exposure, they must ensure the existence of a valid underlying contracted exposure which has not been hedged using any other derivative contract and should be in a position to establish the same, if required.</td> <td valign=\"top\">Provided that Authorised Dealers shall permit users to take position up to USD 5 million equivalent of notional value (outstanding at any point of time), across all Authorised Dealers, for hedging contracted exposure without the requirement to establish the existence of underlying exposure. Authorised Dealers shall inform users that while they are not required to establish the existence of underlying exposure, they must ensure the existence of a valid underlying contracted exposure which has not been hedged using any other derivative contract and should be in a position to establish the same, if required.</td> </tr> <tr> <td colspan=\"3\" valign=\"top\">Paragraph 2.4 (ii) of Part A (Section I) shall be modified</td> </tr> <tr> <td align=\"center\" valign=\"top\">5</td> <td valign=\"top\">Authorised Dealers shall allow users to freely cancel and rebook derivative contracts. However, net gains (gains over and above losses, if any) on derivative contracts booked to hedge an anticipated exposure shall be passed on to the eligible user only at the time of the cash flow of the anticipated transaction. In case of part delivery, net gains shall be transferred on a pro-rata basis.</td> <td valign=\"top\">Authorised Dealers shall not permit users to rebook any foreign exchange derivative contract involving the INR, whether deliverable or non-deliverable, which has been cancelled with any of the Authorised Dealers. Authorised Dealers may, however, continue to permit users to rollover foreign exchange derivative contracts on maturity. Net gains (gains over and above losses, if any) on derivative contracts booked to hedge an anticipated exposure shall be passed on to the eligible user only at the time of the cash flow of the anticipated transaction. In case of part delivery, net gains shall be transferred on a pro-rata basis.</td> </tr> <tr> <td colspan=\"3\" valign=\"top\">The following shall be inserted at the end of Paragraph 2.4 (iv) of Part A (Section I)</td> </tr> <tr> <td align=\"center\" valign=\"top\">6</td> <td align=\"center\" valign=\"top\">-</td> <td valign=\"top\">Additionally, Authorised Dealers shall, at the time of offering a foreign exchange derivative contract involving INR to a user to hedge a contracted exposure, obtain and retain an undertaking from the user that the same underlying exposure has not been hedged with any other Authorised Dealer. Where the same exposure is being hedged in parts with more than one Authorised Dealer, the details of amounts already booked with other Authorised Dealer/s should be clearly indicated in the undertaking. This undertaking can also be obtained as a part of the deal confirmation. Authorised Dealers shall retain any documents called for by them from users for a period not less than two years.</td> </tr> <tr> <td colspan=\"3\" valign=\"top\">New paragraph shall be inserted after paragraph 2.4 (vii) of Part A (Section I) </td> </tr> <tr> <td align=\"center\" valign=\"top\">7</td> <td align=\"center\" valign=\"top\">-</td> <td valign=\"top\">(vii) (a) Authorised Dealers shall not undertake any foreign exchange derivative contract involving INR with their related parties except for the following:<br> <br> (i) cancellation and rollover of existing contracts in terms of this Master Direction; and<br> (ii) transactions undertaken with non-related non-resident users on a back-to-back basis in terms of this Master Direction. </td> </tr> <tr> <td colspan=\"3\" valign=\"top\">Paragraph 3.4 (i) (a) of Part A (Section I) shall be modified</td> </tr> <tr> <td align=\"center\" valign=\"top\">8</td> <td valign=\"top\">The user is allowed to take positions (long or short), without having to establish existence of underlying exposure, up to a single limit of USD 100 million equivalent across all currency pairs involving INR, put together, and combined across all Recognized Stock Exchanges;</td> <td valign=\"top\">The user is allowed to take positions (long or short), without having to establish existence of underlying exposure, up to a single limit of USD 5 million equivalent across all currency pairs involving INR, put together, and combined across all Recognized Stock Exchanges;</td> </tr> <tr> <td colspan=\"3\" valign=\"top\">Paragraph 3.4 (i) (b) of Part A (Section I) shall be modified</td> </tr> <tr> <td align=\"center\" valign=\"top\">9</td> <td valign=\"top\">Recognized Stock Exchanges shall provide a facility to users intending to take position beyond USD 100 million (or equivalent) in contracts involving INR, in all exchanges put together, to designate an Authorised Dealer / Custodian for the purpose of monitoring transactions of the user to ensure that: </td> <td valign=\"top\">Recognized Stock Exchanges shall provide a facility to users intending to take position beyond USD 5 million (or equivalent) in contracts involving INR, in all exchanges put together, to designate an Authorised Dealer / Custodian for the purpose of monitoring transactions of the user to ensure that:</td> </tr> <tr> <td colspan=\"3\" valign=\"top\">Paragraph 3.4 (i) (c) of Part A (Section I) shall be modified</td> </tr> <tr> <td align=\"center\" valign=\"top\">10</td> <td valign=\"top\">For users taking positions beyond the aforesaid limit of USD 100 million, Recognized Stock Exchanges shall provide information on day-end open positions as well as intra-day highest position of the users to the designated Authorised Dealer / Custodian. </td> <td valign=\"top\">For users taking positions beyond the aforesaid limit of USD 5 million, Recognized Stock Exchanges shall provide information on day-end open positions as well as intra-day highest position of the users to the designated Authorised Dealer / Custodian. </td> </tr> <tr> <td colspan=\"3\" valign=\"top\">New paragraph shall be inserted after paragraph 3A of Part C</td> </tr> <tr> <td align=\"center\" valign=\"top\">11</td> <td align=\"center\" valign=\"top\">-</td> <td valign=\"top\">3B. Transactions with related parties<br> <br> Authorised Dealers shall not undertake any foreign exchange derivative contract involving INR with their related parties, except for the following:<br> <br> (i) cancellation and rollover of existing contracts in terms of this Master Direction; and<br> <br> (ii) transactions undertaken with non-related non-resident users on a back-to-back basis in terms of this Master Direction.</td> </tr> <tr> <td colspan=\"3\" valign=\"top\">New paragraph shall be inserted after paragraph 7 of Part C</td> </tr> <tr> <td align=\"center\" valign=\"top\">12</td> <td align=\"center\" valign=\"top\">-</td> <td valign=\"top\">8. Foreign Exchange Risk Reserve (FERR) <br> <br> (i) Authorised Dealers shall maintain a FERR for the following foreign exchange derivative contracts: <br> <br> (a) Foreign exchange derivative contracts involving INR undertaken by an Authorised Dealer for hedging the currency risk of its own assets and liabilities, where the Authorised Dealer is purchasing foreign currency against INR.<br> <br> (b) Foreign exchange derivative contracts involving INR undertaken by an Authorised Dealer with users for the purpose of hedging current account transactions where the user is purchasing foreign currency against INR.<br> <br> Provided that:<br> <br> (i) The Authorised Dealer shall not be required to maintain FERR for foreign exchange derivative contracts involving INR, undertaken with a micro or small enterprise, as defined in Micro, Small and Medium Enterprises Development (MSED) Act, 2006<sup data-toggle=\"tooltip\" title=\"Currently defined in terms of Gazette Notification S.O. 1364 (E) dated March 21, 2025\"><a href=\"#F2\" class=\"links\">2</a></sup>. However, the FERR maintained for foreign exchange derivative transactions undertaken on or before December 03, 2026 shall continue to be maintained till the termination of such contracts. Any rollover of such contracts after this date shall be treated as a fresh contract for the purposes of these Directions.<br> <br> (ii) The Authorised Dealer shall not be required to maintain FERR for foreign exchange derivative contracts involving INR undertaken by users to hedge current account transactions that arise from an underlying capital account transaction.<br> <br> (ii) The FERR shall be equal to 20 per cent of the INR equivalent of the notional amount of each derivative contract.<br> <br> (iii) The FERR applicable for a particular derivative contract shall be maintained from the business day immediately following the date of undertaking the contract on a gross basis <em>viz.</em> on each such derivative transaction until the business day immediately following the termination of the contract. Granular details of the qualifying transactions and associated FERR shall be maintained by the Authorised Dealer and subjected to audit.<br> <br> (iv) Upon part cancellation of the derivative contract, FERR shall be maintained from the business day immediately following the date of part cancellation, on pro-rata basis, on the notional amount of the derivative contract which still remains.<br> <br> (v) In case of a derivative contracts where two or more option contracts are undertaken together in a single structure, the structure shall be treated as one derivative contract. The notional amount of the single option with the highest notional value shall be reckoned for computing the FERR.<br> <br> (vi) The FERR shall be deposited and maintained in the Authorised Dealer&rsquo;s current account on a daily basis with the Reserve Bank. The daily minimum balance maintained in the current account with the Reserve Bank shall not be less than the aggregate of (i) obligation under Section 42(1) of RBI Act, 1934; (ii) FERR as prescribed in this Master Direction; and (iii) any other obligation where cash reserve is required to be maintained with Reserve Bank. The FERR maintained by Authorised Dealers with the Reserve Bank shall not earn any interest.<br> <br> (vii) The FERR requirements will not be applicable for foreign currency derivative contracts involving INR undertaken by Authorised Dealers with the Reserve Bank of India.</td> </tr> <tr> <td colspan=\"3\" valign=\"top\">New paragraph shall be inserted after paragraph A (xiii) of Part E</td> </tr> <tr> <td align=\"center\" valign=\"top\">13</td> <td align=\"center\" valign=\"top\">-</td> <td valign=\"top\">(xiv) Authorised Dealers shall report the details of the FERR maintained on a daily basis through CIMS by 5 PM on each business day. The report will include details of all the derivative contracts along with the notional for which FERR is maintained. </td> </tr> <tr> <td colspan=\"3\" valign=\"top\">New paragraphs shall be inserted after paragraph A (ii) of Annex I to the Master Direction <em>ibid</em></td> </tr> <tr> <td align=\"center\" valign=\"top\">14</td> <td align=\"center\" valign=\"top\">-</td> <td valign=\"top\">ii.a Authorised Dealers shall ensure that their NOP-INR positions in the onshore deliverable market is maintained within USD 100 million at the end of each business day. <br> <br> iii. AD Category-I banks may exclude the swap positions arising out of FCNR (B) deposits, External Commercial Borrowings and Overseas Foreign Currency Borrowings raised in terms of in terms of the <a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13468&Mode=0\" target=\"_blank\" class=\"links\">circulars FMOD.MAOG.No.S-56/01.06.016/2026-27 dated June 8, 2026</a> and <a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13469&Mode=0\" target=\"_blank\" class=\"links\">FMOD.MAOG.No.S-57/01.06.016/2026-27 dated June 8, 2026</a> while ensuring compliance with the provisions at ii.a above. Further, AD Cat-I banks shall exclude the positions arising out of hedged transactions related to the said FCNR (B) deposits, External Commercial Borrowings and Overseas Foreign Currency Borrowings, for the computation of NOOP and while ensuring compliance with the provisions at ii.a above. </td> </tr> </table> <hr> <p class=\"footnote\"><a id=\"F1\"></a><sup>1</sup> Currently defined in terms of <a href=\"https://rbidocs.rbi.org.in/rdocs/content/pdfs/GazetteNotification210325.pdf\" target=\"_blank\" class=\"links\">Gazette Notification S.O. 1364 (E) dated March 21, 2025</a>.</p> <p class=\"footnote\"><a id=\"F2\"></a><sup>2</sup> Currently defined in terms of <a href=\"https://rbidocs.rbi.org.in/rdocs/content/pdfs/GazetteNotification210325.pdf\" target=\"_blank\" class=\"links\">Gazette Notification S.O. 1364 (E) dated March 21, 2025</a>.</p></td> </tr></table> — Thu, 03 Dec 2026 18:35:00",
+      "aiSummary": "Official RBI release: Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "audit requirements",
+        "disclosure norms",
+        "corporate governance",
+        "fintech & payments",
+        "foreign exchange",
+        "investment products"
+      ],
+      "applicableEntities": [],
+      "urgency": "HIGH",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-03T19:54:57.114Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1796327697113-tg1l",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+      "refNumber": "RBI/DOR/2026-27/321",
+      "publishDate": "2026-12-03",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+      "rawText": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 — <table width=\"100%\" border=\"0\" align=\"center\" class=\"td\"> <tr> <td><p>RBI/DOR/2026-27/321</p> <p align=\"right\">December 03, 2026</p> <p>Please refer to the <a href=\"https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13168\" target=\"_blank\" class=\"links\">Reserve Bank of India (Universal Banks &ndash; Licensing) Guidelines, 2025 dated November 28, 2025</a> (hereinafter referred as the &lsquo;Guidelines&rsquo;). To provide clarity to Small Finance Banks aspiring to become a Universal Bank, the guidelines on &lsquo;Voluntary transition of Small Finance Banks to Universal Banks&rsquo; contained in Chapter II of the aforesaid licensing guidelines have been reviewed.</p> <p>2. In exercise of the powers conferred by Section 22 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI hereby issues the Amendment Guidelines hereinafter specified.</p> <p>3. These Guidelines shall be called the Reserve Bank of India (Universal Banks &ndash; Licensing) Amendment Guidelines, 2026.</p> <p>4. These Guidelines shall come into force with immediate effect.</p> <p>5. These Amendment Guidelines shall modify the Guidelines as under:</p> <p class=\"head\">(1) Repeal and substitution of Chapter II</p> <p class=\"head\">Chapter II: Voluntary transition of Small Finance Banks to Universal Banks shall be deleted, and substituted with a new chapter as under:</p> <p class=\"head\">&ldquo;Chapter IIA: Voluntary transition of Small Finance Banks to Universal Banks</p> <p class=\"head\">A. Background</p> <p>55. The small finance bank may continue as a differentiated bank. However, if it aspires to transit into a universal bank, such transition, will require an application to the RBI for conversion, and be subject to the SFB fulfilling the eligibility criteria stipulated below.</p> <p class=\"head\">B. Provisions</p> <p>56. The eligibility criteria for an SFB to transition into a Universal bank will be as below:</p> <p>(1) Scheduled status with a satisfactory track record of performance for a minimum period of five years. The satisfactory track record shall, inter alia, include the following:</p> <ol type=\"i\"> <li> <p>meeting the prescribed CRAR requirements as applicable;</p> </li> <li> <p>having a net profit in the last two financial years; and</p> </li> <li> <p>having GNPA and NNPA of less than or equal to 3% and 1% respectively in the last two financial years;</p> </li> </ol> <p>(2) having a minimum net worth of &#8377;1,000 crore and average total assets of &#8377;50,000 crore and above over the previous four quarters;</p> <p>(The above parameters would be reckoned as assessed in the supervisory review by Reserve Bank)</p> <p>(3) shares of the bank are listed on a recognised stock exchange;</p> <p>57. The following conditions shall be applicable with regard to shareholding pattern:</p> <p>(1) There is no mandatory requirement for an eligible SFB to have an identified promoter. However, the existing promoters of the eligible SFB, if any, shall continue as the promoters on transition to Universal Bank.</p> <p>(2) Addition of new promoters or change in promoters shall not be permitted for an eligible SFB while transitioning to Universal Bank.</p> <p>(3) There shall be no new mandatory lock-in requirement of minimum shareholding for existing promoters in the transitioned Universal Bank.</p> <p>(4) There shall be no change to the promoter shareholding dilution plan already approved by the Reserve Bank.</p> <p>58. The eligible SFB may submit its application for transition to Universal Bank, through&nbsp;<a href=\"https://pravaah.rbi.org.in/pravaah/#/login\" target=\"_blank\" class=\"links\">PRAVAAH</a>, in the prescribed form (Form III) in terms of Rule 11 of the Banking Regulation (Companies) Rules, 1949, along with a detailed business plan including strategic and operational plan and other requisite documents, addressed to The Chief General Manager, Department of Regulation, Reserve Bank of India, Central Office, Central Office Building, Shahid Bhagat Singh Road, Mumbai - 400001.</p> <p>59. The application for transition from SFB to Universal Bank shall be assessed in accordance with Chapter I of this Guidelines. The transition shall be contingent upon the satisfaction of the RBI with regards to proper governance arrangements, managerial and technological capabilities, risk management, compliance, audit and internal control functions, well diversified loan portfolio, and the viability of the business plan. Further, on transition the bank shall be subjected to all the norms including NOFHC structure (as applicable) as per Chapter I of this Guidelines and the&nbsp;<a href=\"https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12932\" target=\"_blank\" class=\"links\">Reserve Bank of India (Non-Operative Financial Holding Company) Directions, 2025</a>.&rdquo;.</p> <p>(Manoranjan Padhy)<br> Chief General Manager</p></td> </tr></table> — Thu, 03 Dec 2026 18:35:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "audit requirements",
+        "corporate governance",
+        "fintech & payments",
+        "investment products"
+      ],
+      "applicableEntities": [],
+      "urgency": "HIGH",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-03T19:54:57.113Z",
+      "isNew": true
+    },
+    {
+      "id": "sebi-1796327696503-izeb",
+      "regulator": "SEBI",
+      "title": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+      "refNumber": "",
+      "publishDate": "2026-12-03",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+      "rawText": "Dec 03, 2026 Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+      "aiSummary": "Official SEBI release: Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs). See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-03T19:54:56.503Z",
+      "isNew": true
+    },
+    {
+      "id": "sebi-1796327696501-9i1j",
+      "regulator": "SEBI",
+      "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+      "refNumber": "",
+      "publishDate": "2026-12-03",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
+      "rawText": "Dec 03, 2026 Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+      "aiSummary": "Official SEBI release: Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-03T19:54:56.501Z",
+      "isNew": true
+    },
+    {
+      "id": "sebi-1796327696499-4ztu",
+      "regulator": "SEBI",
+      "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
+      "refNumber": "",
+      "publishDate": "2026-12-03",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+      "rawText": "Dec 03, 2026 Review of Framework related to exit offer in case of change in sponsor for REITs​",
+      "aiSummary": "Official SEBI release: Review of Framework related to exit offer in case of change in sponsor for REITs​. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-03T19:54:56.499Z",
+      "isNew": true
+    },
     {
       "id": "sebi-1796168500807-2a8i",
       "regulator": "SEBI",
@@ -3110,9 +3228,9 @@
       "name": "SEBI Legal Circulars & Guidelines",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&smid=0&ssid=7",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-02T18:31:36.050Z",
+      "lastScrapeTime": "2026-12-03T19:54:56.507Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 25 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 25 items; 3 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 25
     },
     {
@@ -3121,9 +3239,9 @@
       "name": "RBI Notifications & Master Directions",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-02T18:31:36.820Z",
+      "lastScrapeTime": "2026-12-03T19:54:57.116Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 10 items; 2 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
     },
     {
@@ -3132,7 +3250,7 @@
       "name": "Ministry of Corporate Affairs Notifications & Circulars",
       "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-02T18:31:37.585Z",
+      "lastScrapeTime": "2026-12-03T19:54:57.534Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: MCA returned HTTP 403",
       "totalItemsScraped": 0
@@ -3143,7 +3261,7 @@
       "name": "CBDT / Income Tax Circulars & Orders",
       "url": "https://www.incometaxindia.gov.in/circular-rss-feed/-/asset_publisher/bxhj/rss",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-02T18:31:38.713Z",
+      "lastScrapeTime": "2026-12-03T19:54:58.224Z",
       "lastScrapeStatus": "success",
       "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
@@ -3154,7 +3272,7 @@
       "name": "CBIC / GST & Customs Notifications",
       "url": "https://taxinformation.cbic.gov.in/",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-02T18:31:40.265Z",
+      "lastScrapeTime": "2026-12-03T19:55:01.332Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: fetch failed",
       "totalItemsScraped": 0
