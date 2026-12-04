@@ -1,7 +1,7 @@
 {
   "api": "RegIntel Public API",
   "version": "v1",
-  "generatedAt": "2026-12-04T10:06:11.407Z",
+  "generatedAt": "2026-12-04T19:00:28.377Z",
   "refreshCadence": "Every 5 minutes",
   "coverage": [
     "SEBI",
@@ -10,8 +10,77 @@
     "CBDT",
     "CBIC"
   ],
-  "notificationCount": 139,
+  "notificationCount": 142,
   "notifications": [
+    {
+      "id": "rbi-1796410824262-gbx9",
+      "regulator": "RBI",
+      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+      "refNumber": "RBI/2026-27/324",
+      "publishDate": "2026-12-04",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+      "rawText": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate — <table width=\"100%\" border=\"0\" align=\"center\" class=\"td\"> <tr> <td><p>RBI/2026-27/324<br>DoR.RET.REC.272/12.01.001/2026-27</p> <p align=\"right\">December 04, 2026</p> <p>All banks,</p> <p>Madam / Sir,</p> <p class=\"head\">Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate</p> <p>Please refer to our <a href=\"https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13728&Mode=0\" target=\"_blank\" class=\"links\">circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026</a> on the captioned subject.</p> <p>2. As announced in the <a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116\" target=\"_blank\" class=\"links\">Monetary Policy Statement 2026-27 dated December 04, 2026</a>, the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect. Accordingly, all penal interest rates on shortfall in CRR and SLR requirements, which are specifically linked to the Bank Rate, also stand revised as under:</p> <p align=\"center\" class=\"head\">Penal Interest Rates which are linked to the Bank Rate</p> <table width=\"90%\" border=\"0\" align=\"center\" cellpadding=\"0\" cellspacing=\"1\" class=\"tablebg\"> <tr class=\"head\"> <td width=\"32%\" align=\"center\">Item</td> <td width=\"34%\" align=\"center\">Existing Rate</td> <td width=\"34%\" align=\"center\">Revised Rate<br> (With immediate effect)</td> </tr> <tr> <td>Penal interest rates on shortfalls in reserve requirements (depending on duration of shortfall)</td> <td>Bank Rate plus 3.0 percentage points (8.75 per cent) or Bank Rate plus 5.0 percentage points (10.75 per cent)</td> <td>Bank Rate plus 3.0 percentage points (9.25 per cent) or Bank Rate plus 5.0 percentage points (11.25 per cent)</td> </tr> </table> <p>Yours faithfully,</p> <p>(Manoranjan Padhy)<br> Chief General Manager</p></td> </tr></table> — Fri, 04 Dec 2026 15:55:00",
+      "aiSummary": "Official RBI release: Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "disclosure norms",
+        "corporate governance"
+      ],
+      "applicableEntities": [],
+      "urgency": "HIGH",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-04T19:00:24.262Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1796410824260-5aek",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "refNumber": "RBI/2026-27/325",
+      "publishDate": "2026-12-04",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+      "rawText": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 — <table width=\"100%\" border=\"0\" align=\"center\" class=\"td\"> <tr> <td><p>RBI/2026-27/325<br>A.P. (DIR Series) Circular No. 31</p> <p align=\"right\">December 04, 2026</p> <p>To,</p> <p> All Authorised Persons</p> <p>Madam/Sir,</p> <p align=\"center\" class=\"head\">Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026</p> <p>Please refer to paragraph 3 of the <a href=\"https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118\" target=\"_blank\" class=\"links\">Statement on Developmental and Regulatory Policies</a> announced as part of the <a href=\"https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116\" target=\"_blank\" class=\"links\">Bi-monthly Monetary Policy Statement for 2026-27 dated December 04, 2026</a>, regarding rationalisation of foreign investment in debt instruments. Attention of Authorised Dealer Category-I (AD Category-I) banks is also invited to the Foreign Exchange Management (Debt Instruments) Regulations, 2019 notified vide <a href=\"https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12099&Mode=0\" target=\"_blank\" class=\"links\">Notification No. FEMA. 396/2019-RB dated October 17, 2019</a>, as amended from time to time; and the <a href=\"https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12765\" target=\"_blank\" class=\"links\">Master Direction - Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2025 dated January 07, 2025</a>, as amended from time to time.</p> <p><span class=\"head\">2.</span> At present, investments by Foreign Portfolio Investors (FPIs) in corporate debt securities through the General Route are, inter-alia, subject to:</p> <ol type=\"a\"> <li> <p>An investment limit of 15 per cent of the outstanding stock of corporate bonds;</p> </li> <li> <p>An issue-wise limit; and</p> </li> <li> <p> A minimum residual maturity requirement.</p> </li> </ol> <p>Further, FPIs are also permitted to invest in corporate debt securities under the Voluntary Retention Route (VRR) subject to certain conditions in terms of paragraph 5 of the Master Direction ibid.</p> <p><span class=\"head\">3.</span> On a review and to provide greater ease of investment for non-resident investors in corporate debt securities, it has been decided as under:</p> <ol type=\"a\"> <li> <p>There shall be a single route for FPI investment in all corporate debt securities except money market instruments &ndash; the Single Access Route. The investment limit of 15 per cent of the outstanding stock of corporate bonds stands withdrawn as do the issue-wise limit and the minimum residual maturity requirement.</p> </li> <li> <p>The VRR stands withdrawn and further investments under this Route shall not be permitted. Existing commitments under the VRR shall continue to be governed by the extant provisions till the completion of the applicable retention period.</p> </li> </ol> <p><span class=\"head\">4.</span> Investment in debt securities by individual Persons Resident Outside India (PROIs) has been rationalised and simplified as under:</p> <ol type=\"a\"> <li> <p>Non-resident Indians (NRIs) / Overseas Citizens of India (OCIs) may, on repatriation basis and without the need to register as an FPI, henceforth, invest in all corporate debt securities eligible for investment by FPIs, without any investment limits, in addition to other instruments permitted for investment in terms of the Foreign Exchange Management (Debt Instruments) Regulations, 2019, as amended from time to time; and</p> </li> <li> <p>Individual PROIs (other than NRIs and OCIs) may, on repatriation basis and without the need to register as an FPI, invest in debt instruments eligible for investment by FPIs. Such investments shall also not be subject to investment limits / constraints.</p> </li> </ol> <p><span class=\"head\">5.</span> The extant instructions on non-resident investment in debt instruments compiled in the Master Direction ibid, have been updated and the <a href=\"https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13779\" target=\"_blank\" class=\"links\">Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026</a>, as enclosed herewith, issued. With the issue of these Directions, the existing <a href=\"https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12765\" target=\"_blank\" class=\"links\">Master Direction - Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2025 dated January 07, 2025</a> and the circulars / directions / guidelines consolidated therein, stand repealed.</p> <p><span class=\"head\">6.</span> The Directions shall come into effect immediately.</p> <p><span class=\"head\">7.</span> AD Category-I banks may bring the contents of these directions to the notice of their constituents.</p> <p><span class=\"head\">8.</span> The directions contained in this circular have been issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999 (42 of 1999) and section 45W of the Reserve Bank of India Act, 1934, without prejudice to permissions / approval, if any, required under any other law.</p> <p align=\"right\">Yours faithfully,</p> <p align=\"right\">(Dimple Bhandia)<br> Chief General Manager</p></td> </tr></table> — Fri, 04 Dec 2026 17:40:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "disclosure norms",
+        "foreign exchange",
+        "investment products"
+      ],
+      "applicableEntities": [],
+      "urgency": "HIGH",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-04T19:00:24.260Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1796410824258-gu6u",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "refNumber": "",
+      "publishDate": "2026-12-04",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+      "rawText": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 — Fri, 04 Dec 2026 17:40:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "investment products"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-04T19:00:24.258Z",
+      "isNew": true
+    },
     {
       "id": "rbi-1796378769255-46fz",
       "regulator": "RBI",
@@ -3272,7 +3341,7 @@
       "name": "SEBI Legal Circulars & Guidelines",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&smid=0&ssid=7",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-04T10:06:08.966Z",
+      "lastScrapeTime": "2026-12-04T19:00:23.406Z",
       "lastScrapeStatus": "success",
       "lastScrapeMessage": "Extracted 25 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 25
@@ -3283,9 +3352,9 @@
       "name": "RBI Notifications & Master Directions",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-04T10:06:09.259Z",
+      "lastScrapeTime": "2026-12-04T19:00:24.266Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 10 items; 2 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 10 items; 3 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
     },
     {
@@ -3294,7 +3363,7 @@
       "name": "Ministry of Corporate Affairs Notifications & Circulars",
       "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-04T10:06:09.588Z",
+      "lastScrapeTime": "2026-12-04T19:00:25.394Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: MCA returned HTTP 403",
       "totalItemsScraped": 0
@@ -3305,7 +3374,7 @@
       "name": "CBDT / Income Tax Circulars & Orders",
       "url": "https://www.incometaxindia.gov.in/circular-rss-feed/-/asset_publisher/bxhj/rss",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-04T10:06:09.909Z",
+      "lastScrapeTime": "2026-12-04T19:00:26.695Z",
       "lastScrapeStatus": "success",
       "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
@@ -3316,7 +3385,7 @@
       "name": "CBIC / GST & Customs Notifications",
       "url": "https://taxinformation.cbic.gov.in/",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-04T10:06:11.298Z",
+      "lastScrapeTime": "2026-12-04T19:00:28.285Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: fetch failed",
       "totalItemsScraped": 0
