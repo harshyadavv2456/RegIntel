@@ -1,7 +1,7 @@
 {
   "api": "RegIntel Public API",
   "version": "v1",
-  "generatedAt": "2026-12-15T08:04:04.018Z",
+  "generatedAt": "2026-12-16T03:40:36.025Z",
   "refreshCadence": "Every 5 minutes",
   "coverage": [
     "SEBI",
@@ -10,8 +10,228 @@
     "CBDT",
     "CBIC"
   ],
-  "notificationCount": 151,
+  "notificationCount": 161,
   "notifications": [
+    {
+      "id": "rbi-1797392432192-j7y9",
+      "regulator": "RBI",
+      "title": "Swap Facility for FCNR (B) Deposits",
+      "refNumber": "RBI/2026-27/331",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+      "rawText": "Swap Facility for FCNR (B) Deposits — <table width=\"100%\" border=\"0\" align=\"center\" class=\"td\"> <tr> <td><p>RBI/2026-27/331<br> FMOD.MAOG.No.S292/01.06.016/2026-27</p> <p align=\"right\">December 15, 2026</p> <p>All Authorised Dealer Category-I Banks</p> <p>Madam / Sir,</p> <p class=\"head\" align=\"center\">Swap Facility for FCNR (B) Deposits</p> <p>Please refer to the Reserve Bank notification <a href=\"https://rbi.org.in/scripts/NotificationUser.aspx?Id=13468&Mode=0\" target=\"_blank\" class=\"links\">FMOD.MAOG.NO.S-56/01.06016/2026-27 dated June 8, 2026</a> on the captioned subject.</p> <p>2. With reference to paragraph 3(j) of the aforesaid notification, it is clarified that in the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim in respect of the FCNR(B) deposit mobilized under the swap scheme and held in the deceased depositor&rsquo;s name. The swap undertaken by the bank with the Reserve Bank against such mobilized FCNR (B) deposits would, however, not be cancelled.</p> <p align=\"right\">Yours sincerely,</p> <p align=\"right\">(G. Seshsayee)<br> Chief General Manager</p></td> </tr></table> — Tue, 15 Dec 2026 17:05:00",
+      "aiSummary": "Official RBI release: Swap Facility for FCNR (B) Deposits. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:32.192Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1797392432189-vrxe",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+      "refNumber": "",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+      "rawText": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 — Tue, 15 Dec 2026 19:20:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:32.189Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1797392432186-lyxs",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "refNumber": "",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+      "rawText": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 — Tue, 15 Dec 2026 19:20:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:32.186Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1797392432184-vmpo",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+      "refNumber": "",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+      "rawText": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 — Tue, 15 Dec 2026 19:20:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "fintech & payments"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:32.184Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1797392432181-vxxq",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+      "refNumber": "",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+      "rawText": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 — Tue, 15 Dec 2026 19:20:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:32.181Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1797392432176-gk50",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+      "refNumber": "",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+      "rawText": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 — Tue, 15 Dec 2026 19:20:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:32.176Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1797392432173-70lh",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "refNumber": "",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+      "rawText": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 — Tue, 15 Dec 2026 19:20:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:32.173Z",
+      "isNew": true
+    },
+    {
+      "id": "rbi-1797392432170-sejt",
+      "regulator": "RBI",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "refNumber": "",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+      "rawText": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 — Tue, 15 Dec 2026 19:20:00",
+      "aiSummary": "Official RBI release: Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:32.170Z",
+      "isNew": true
+    },
+    {
+      "id": "sebi-1797392431401-8i69",
+      "regulator": "SEBI",
+      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "refNumber": "",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+      "rawText": "Dec 15, 2026 Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "aiSummary": "Official SEBI release: Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "disclosure norms"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:31.401Z",
+      "isNew": true
+    },
+    {
+      "id": "sebi-1797392431398-yi24",
+      "regulator": "SEBI",
+      "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+      "refNumber": "",
+      "publishDate": "2026-12-15",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+      "rawText": "Dec 15, 2026 Review of Periodic Reporting format for Credit Rating Agencies",
+      "aiSummary": "Official SEBI release: Review of Periodic Reporting format for Credit Rating Agencies. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "disclosure norms"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-16T03:40:31.398Z",
+      "isNew": true
+    },
     {
       "id": "rbi-1797046313591-3rvk",
       "regulator": "RBI",
@@ -3554,9 +3774,9 @@
       "name": "SEBI Legal Circulars & Guidelines",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&smid=0&ssid=7",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-15T08:04:00.106Z",
+      "lastScrapeTime": "2026-12-16T03:40:31.404Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 25 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 25 items; 2 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 25
     },
     {
@@ -3565,9 +3785,9 @@
       "name": "RBI Notifications & Master Directions",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-15T08:04:00.220Z",
+      "lastScrapeTime": "2026-12-16T03:40:32.195Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 10 items; 8 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
     },
     {
@@ -3576,7 +3796,7 @@
       "name": "Ministry of Corporate Affairs Notifications & Circulars",
       "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-15T08:04:00.599Z",
+      "lastScrapeTime": "2026-12-16T03:40:32.595Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: MCA returned HTTP 403",
       "totalItemsScraped": 0
@@ -3587,7 +3807,7 @@
       "name": "CBDT / Income Tax Circulars & Orders",
       "url": "https://www.incometaxindia.gov.in/circular-rss-feed/-/asset_publisher/bxhj/rss",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-15T08:04:00.912Z",
+      "lastScrapeTime": "2026-12-16T03:40:33.018Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: CBDT RSS returned HTTP 403",
       "totalItemsScraped": 10
@@ -3598,7 +3818,7 @@
       "name": "CBIC / GST & Customs Notifications",
       "url": "https://taxinformation.cbic.gov.in/",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-15T08:04:03.766Z",
+      "lastScrapeTime": "2026-12-16T03:40:35.952Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: fetch failed",
       "totalItemsScraped": 0
