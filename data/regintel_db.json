@@ -1,6 +1,28 @@
 {
   "notifications": [
     {
+      "id": "sebi-1798571420201-e7d9",
+      "regulator": "SEBI",
+      "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+      "refNumber": "",
+      "publishDate": "2026-12-29",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
+      "rawText": "Dec 29, 2026 Advertisement Code for Online Bond Platform Providers (OBPPs)",
+      "aiSummary": "Official SEBI release: Advertisement Code for Online Bond Platform Providers (OBPPs). See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "other"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-29T19:10:20.201Z",
+      "isNew": true
+    },
+    {
       "id": "rbi-1798544458979-e6b2",
       "regulator": "RBI",
       "title": "Customer Service by Authorised Persons – Cross-border Transactions",
@@ -4480,9 +4502,9 @@
       "name": "SEBI Legal Circulars & Guidelines",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&smid=0&ssid=7",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-29T11:40:57.495Z",
+      "lastScrapeTime": "2026-12-29T19:10:20.209Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 25 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 25 items; 1 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 25
     },
     {
@@ -4491,9 +4513,9 @@
       "name": "RBI Notifications & Master Directions",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-29T11:40:58.985Z",
+      "lastScrapeTime": "2026-12-29T19:10:21.185Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 10 items; 10 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
     },
     {
@@ -4502,7 +4524,7 @@
       "name": "Ministry of Corporate Affairs Notifications & Circulars",
       "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-29T11:40:59.422Z",
+      "lastScrapeTime": "2026-12-29T19:10:21.485Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: MCA returned HTTP 403",
       "totalItemsScraped": 0
@@ -4513,7 +4535,7 @@
       "name": "CBDT / Income Tax Circulars & Orders",
       "url": "https://www.incometaxindia.gov.in/circular-rss-feed/-/asset_publisher/bxhj/rss",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-29T11:40:59.996Z",
+      "lastScrapeTime": "2026-12-29T19:10:22.074Z",
       "lastScrapeStatus": "success",
       "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
@@ -4524,7 +4546,7 @@
       "name": "CBIC / GST & Customs Notifications",
       "url": "https://taxinformation.cbic.gov.in/",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-29T11:41:02.732Z",
+      "lastScrapeTime": "2026-12-29T19:10:24.642Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: fetch failed",
       "totalItemsScraped": 0
