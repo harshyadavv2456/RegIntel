@@ -1,6 +1,29 @@
 {
   "notifications": [
     {
+      "id": "rbi-1798735779751-ehh4",
+      "regulator": "RBI",
+      "title": "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal",
+      "refNumber": "RBI/2026-27/360",
+      "publishDate": "2026-12-31",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0",
+      "rawText": "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal — <table width=\"100%\" border=\"0\" align=\"center\" class=\"td\"><tr><td><p>RBI/2026-27/360<br> A.P. (DIR Series) Circular No.33</p> <p align=\"right\">December 31, 2026</p> <p>To</p> <p> All Category-I Authorised Dealer Banks</p> <p>Madam / Sir,</p> <p align=\"center\" class=\"head\">Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal</p> <p>Currently, the FC-GPR (Foreign Currency - Gross Provisional Return) records filed by Companies between June 1, 2000 and August 31, 2018 are available in physical form across various Regional Offices (ROs) of RBI or in legacy packages. Any stakeholder desirous of obtaining a copy of the acknowledgement of foreign investment issued during such period is currently required to approach the concerned RO of the RBI to obtain such records. </p> <p>2. In order to improve investor experience and promote ease of doing business, legacy records held with RBI have since been digitized and uploaded on the FIRMS Portal. A new feature namely &lsquo;e-FIA (electronic- Foreign Investment Acknowledgement) request&rsquo;, has been introduced in the FIRMS Portal. Using this Portal, any investor, or an investee, can place a request with any AD bank for obtaining a copy of the foreign investment acknowledgement pertaining to their past FC-GPR filing. The AD Bank, after due verification of the request, shall generate the acknowledgement through the &lsquo;e-FIA generation&rsquo; module in the FIRMS Portal. AD banks shall ensure to process the e-FIA request within 10 working days from the date of receipt.</p> <p>3. Additionally, a separate search module namely, &lsquo;Legacy Data&rsquo; has also been enabled for AD Banks in the FIRMS Portal. This will provide AD Banks centralized digital access to all past FC-GPR filings pertaining to the period from June 1, 2000 to August 31, 2018. </p> <p>4. The &lsquo;e-FIA request&rsquo; feature for the applicants as well as the &lsquo;e-FIA generation&rsquo; and &lsquo;Legacy Data&rsquo; modules for the AD Banks shall be available in the FIRMS Portal with effect from January 1, 2027. The detailed operational instructions will be available in the User Manual uploaded on the FIRMS Portal. </p> <p>5. AD category-I banks are requested to bring the contents of this Circular to the notice of their constituents and customers and provide necessary support to them. </p> <p>Yours faithfully,</p> <p>(Dr. Aditya Gaiha) <br> Chief General Manager-in-Charge</p></td></tr></table> — Thu, 31 Dec 2026 14:25:00",
+      "aiSummary": "Official RBI release: Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "tax filing",
+        "investment products"
+      ],
+      "applicableEntities": [],
+      "urgency": "MEDIUM",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2026-12-31T16:49:39.751Z",
+      "isNew": true
+    },
+    {
       "id": "sebi-1798571420201-e7d9",
       "regulator": "SEBI",
       "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
@@ -4502,7 +4525,7 @@
       "name": "SEBI Legal Circulars & Guidelines",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&smid=0&ssid=7",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-31T08:50:40.412Z",
+      "lastScrapeTime": "2026-12-31T16:49:39.698Z",
       "lastScrapeStatus": "success",
       "lastScrapeMessage": "Extracted 25 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 25
@@ -4513,9 +4536,9 @@
       "name": "RBI Notifications & Master Directions",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2026-12-31T08:50:40.483Z",
+      "lastScrapeTime": "2026-12-31T16:49:39.757Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 10 items; 1 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
     },
     {
@@ -4524,7 +4547,7 @@
       "name": "Ministry of Corporate Affairs Notifications & Circulars",
       "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-31T08:50:41.125Z",
+      "lastScrapeTime": "2026-12-31T16:49:40.078Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: MCA returned HTTP 403",
       "totalItemsScraped": 0
@@ -4535,7 +4558,7 @@
       "name": "CBDT / Income Tax Circulars & Orders",
       "url": "https://www.incometaxindia.gov.in/circular-rss-feed/-/asset_publisher/bxhj/rss",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-31T08:50:41.728Z",
+      "lastScrapeTime": "2026-12-31T16:49:40.740Z",
       "lastScrapeStatus": "success",
       "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
@@ -4546,7 +4569,7 @@
       "name": "CBIC / GST & Customs Notifications",
       "url": "https://taxinformation.cbic.gov.in/",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2026-12-31T08:50:42.859Z",
+      "lastScrapeTime": "2026-12-31T16:49:43.303Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: fetch failed",
       "totalItemsScraped": 0
