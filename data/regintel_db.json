@@ -1,6 +1,28 @@
 {
   "notifications": [
     {
+      "id": "sebi-1798828508064-zyr7",
+      "regulator": "SEBI",
+      "title": "Removal of Additional Disclosure Framework",
+      "refNumber": "",
+      "publishDate": "2027-01-01",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "rawText": "Jan 01, 2027 Removal of Additional Disclosure Framework",
+      "aiSummary": "Official SEBI release: Removal of Additional Disclosure Framework. See the source document for the authoritative requirements and effective dates.",
+      "impactTags": [
+        "disclosure norms"
+      ],
+      "applicableEntities": [],
+      "urgency": "LOW",
+      "keyActionItems": [
+        "Review the official source document and identify applicability.",
+        "Confirm effective date, deadlines, and implementation requirements.",
+        "Record any required internal compliance action."
+      ],
+      "scrapedAt": "2027-01-01T18:35:08.064Z",
+      "isNew": true
+    },
+    {
       "id": "rbi-1798735779751-ehh4",
       "regulator": "RBI",
       "title": "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal",
@@ -4525,9 +4547,9 @@
       "name": "SEBI Legal Circulars & Guidelines",
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&smid=0&ssid=7",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2027-01-01T10:45:10.034Z",
+      "lastScrapeTime": "2027-01-01T18:35:08.072Z",
       "lastScrapeStatus": "success",
-      "lastScrapeMessage": "Extracted 25 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
+      "lastScrapeMessage": "Extracted 25 items; 1 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 25
     },
     {
@@ -4536,10 +4558,10 @@
       "name": "RBI Notifications & Master Directions",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
       "frequency": "Every 30 mins",
-      "lastScrapeTime": "2027-01-01T10:45:11.145Z",
-      "lastScrapeStatus": "failed",
-      "lastScrapeMessage": "Scrape failed: RBI RSS returned HTTP 404",
-      "totalItemsScraped": 10
+      "lastScrapeTime": "2027-01-01T18:35:10.496Z",
+      "lastScrapeStatus": "success",
+      "lastScrapeMessage": "Extracted 0 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
+      "totalItemsScraped": 0
     },
     {
       "id": "src-mca-circulars",
@@ -4547,7 +4569,7 @@
       "name": "Ministry of Corporate Affairs Notifications & Circulars",
       "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2027-01-01T10:45:11.464Z",
+      "lastScrapeTime": "2027-01-01T18:35:10.844Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: MCA returned HTTP 403",
       "totalItemsScraped": 0
@@ -4558,7 +4580,7 @@
       "name": "CBDT / Income Tax Circulars & Orders",
       "url": "https://www.incometaxindia.gov.in/circular-rss-feed/-/asset_publisher/bxhj/rss",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2027-01-01T10:45:12.068Z",
+      "lastScrapeTime": "2027-01-01T18:35:11.641Z",
       "lastScrapeStatus": "success",
       "lastScrapeMessage": "Extracted 10 items; 0 new circular(s) ingested with deterministic source-grounded classification.",
       "totalItemsScraped": 10
@@ -4569,7 +4591,7 @@
       "name": "CBIC / GST & Customs Notifications",
       "url": "https://taxinformation.cbic.gov.in/",
       "frequency": "Every 1 hour",
-      "lastScrapeTime": "2027-01-01T10:45:15.554Z",
+      "lastScrapeTime": "2027-01-01T18:35:14.227Z",
       "lastScrapeStatus": "failed",
       "lastScrapeMessage": "Scrape failed: fetch failed",
       "totalItemsScraped": 0
